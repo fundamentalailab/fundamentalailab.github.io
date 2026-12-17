@@ -243,6 +243,8 @@ We put the _fun_ into fundamental research.
   </ul> -->
 <!-- <h3 style="font-size: 1rem; font-weight: bolder;">Events</h3> -->
 <ul>
+  <li>6 Papers accepted to ICLR'27! See you in SF.</li>
+  <li>Our ex-PhD student, P. Lippe received the ELLIS PhD Award.</li>
   <li>Yuki received the ECVA Young Researcher Award!</li>
   <li>We just had our research retreat at the lovely [Speinshart AI monastery](https://speinshart.ai/)! </li>
 </ul>
