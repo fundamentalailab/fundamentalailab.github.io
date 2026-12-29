@@ -49,7 +49,7 @@ staff:
     - name: Raza Yunus
       description: PhD Student at University of Technology Nuremberg (2026-)
       website: https://razayunus.github.io/
-      picture: raza.jpg
+      picture: raza.png
     - name: Agniv Sharma
       description: PhD Student at University of Technology Nuremberg (2026-)
       website: https://scholar.google.com/citations?user=dQScRJsAAAAJ&hl=en 
@@ -85,7 +85,7 @@ staff:
     - name: Arpit Jadon
       description: Researcher at DLR (2025-)
       website: https://scholar.google.com/citations?user=obnUbCoAAAAJ&hl=en
-      picture: arpit.png
+      picture: arpit.jpg
     - name: Cathrin Titschack
       description: Team Assistance of FunAI Lab at UTN
       website: https://www.utn.de/person/cathrin-titschack/
