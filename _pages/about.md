@@ -49,7 +49,7 @@ staff:
     - name: Raza Yunus
       description: PhD Student at University of Technology Nuremberg (2026-)
       website: https://razayunus.github.io/
-      picture: raza.png
+      picture: raza.jpg
     - name: Agniv Sharma
       description: PhD Student at University of Technology Nuremberg (2026-)
       website: https://scholar.google.com/citations?user=dQScRJsAAAAJ&hl=en 
