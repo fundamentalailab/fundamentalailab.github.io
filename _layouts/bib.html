@@ -3,13 +3,22 @@
 <div class="item" data-topics="{{ entry.topics | default: '' | escape }}">
   <div class="container">
     {% if entry.preview contains '://' -%}
-      <img class="preview z-depth-1 rounded" src="{{ entry.preview }}">
+      <img class="preview z-depth-1 rounded" src="{{ entry.preview }}" loading="lazy">
     {%- else -%}
-      {%- assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' -%}
-      {% include figure.html
-      path=entry_path
-      class="preview z-depth-1 rounded"
-      alt=entry.preview -%}
+      {%- comment -%} The empty figure keeps the two-column layout for entries without a preview. {%- endcomment -%}
+      <figure>
+        {%- if entry.preview and entry.preview != "" -%}
+        {%- assign entry_path = entry.preview | prepend: '/assets/img/publication_preview/' -%}
+        {%- assign entry_base = entry_path | remove: ".jpg" | remove: ".jpeg" | remove: ".png" | remove: ".tiff" -%}
+        <picture>
+          {%- comment -%} Thumbnails are 120px wide, so always use the 480px WebP. GIFs have no WebP version. {%- endcomment -%}
+          {%- if site.imagemagick.enabled and entry_base != entry_path -%}
+          <source type="image/webp" srcset="{{ entry_base | relative_url }}-480.webp">
+          {%- endif -%}
+          <img class="preview z-depth-1 rounded" src="{{ entry_path | relative_url }}" alt="{{ entry.preview }}" loading="lazy" onerror="this.onerror=null; this.parentNode.querySelectorAll('source').forEach(function(s) { s.remove(); });">
+        </picture>
+        {%- endif -%}
+      </figure>
     {%- endif -%}
     <div class="content">
       <div class="date">{{ entry.month }} {{ entry.year }}</div>
